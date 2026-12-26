@@ -15,7 +15,7 @@ Installs the provided version of Lem Common Lisp editor.
 
 | Options Id | Description | Type | Default Value |
 |-----|-----|-----|-----|
-| version | Select a Lem version to install. | string | latest |
+| version | Select a Lem tag to install. latest and lem-project/lem use the stable v2.3.0 release. | string | latest |
 
 
 
