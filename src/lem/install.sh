@@ -405,8 +405,10 @@ fi
 
 # Install Lem from source if needed
 case "${LEM_VERSION}" in
-    latest)
-       install_user_package $INSTALL_UNDER_ROOT lem-project/lem
+    latest|lem-project/lem)
+       # Use the latest stable release. The development branch can require
+       # build tooling that Roswell's installer does not provide.
+       install_user_package "$INSTALL_UNDER_ROOT" lem-project/lem/v2.3.0
        sudo_if lem --version
        ;;
     none)
